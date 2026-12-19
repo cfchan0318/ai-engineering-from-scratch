@@ -166,3 +166,8 @@ site/landscape-logos-*.bin
 site/playground/dist/
 site/playground-map.json
 site/playground-licenses.txt
+
+#Phase 0 - 02 - Exercise
+*.pt
+*.pth
+*.safetensors
